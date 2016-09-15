@@ -15,8 +15,8 @@ Each flushed record passed to *all* outputs. The each output can has arbitrary n
 After using a new output it has no defined filters. You add them with methods of `Output` struct.
 There are two groups of filtering methods:
 
-* first group allows to drop out unneed records
-* second group allows drop out unneeded pairs for more compact record output
+* first group allows drop out unwanted records
+* second group allows drop out unwanted pairs for more compact record output
 
 By default no restrictions so a new output will pass all records logged by application.
 Combination of filters defines which records will pass to each output.
