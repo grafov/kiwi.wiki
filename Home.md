@@ -38,3 +38,7 @@ With `Begin` and `Finish` you can define prefix and suffix for each record. It i
 See the sample realization in `formatter.go` for Logfmt and JSON formatters.
 
 After formatting bytes passed to `io.Writer` of the selected `Sink`.
+
+## Architecture view of a logger
+
+![Kiwi arch](kiwi-arch.png)
