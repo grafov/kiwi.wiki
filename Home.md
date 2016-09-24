@@ -41,4 +41,4 @@ After formatting bytes passed to `io.Writer` of the selected `Sink`.
 
 ## Architecture view of a logger
 
-![Kiwi arch](http://github.com/grafov/kiwi/kiwi-arch.png)
+[[kiwi-arch.png]]
