@@ -1,5 +1,3 @@
-# Filters
-
 Each log record checked with a set of filters. 
 If it pass all checks then it passed to the writer of the sink.
 There are filters described below maybe set for the sink.
