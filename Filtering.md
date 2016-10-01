@@ -28,11 +28,21 @@ Filter passed if the `key` not exists in the record.
 
 Filter passed if the value for the `key` is greater or equal than `from` or greater or equal than `to`.
 Filter passed if the `key` not exists in the record.
+Each of supported types has its own WithRange. For example:
+
+* `WithRangeInt64` for int64
+* `WithRangeFloat64` for float64
+* `WithRangeString` for string
 
 ## WithoutRange(key, from, to)
 
 Filter passed if the value for the `key` is lesser than `from` or greater than `to`.
 Filter passed if the `key` not exists in the record.
+As for WithRange filters each of supported types has its own WithoutRange. For example:
+
+* `WithoutRangeInt64` for int64
+* `WithoutRangeFloat64` for float64
+* `WithoutRangeString` for string
 
 ## FilterKey
 
