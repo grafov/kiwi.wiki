@@ -44,10 +44,10 @@ As for WithRange filters each of supported types has its own WithoutRange. For e
 * `WithoutRangeFloat64` for float64
 * `WithoutRangeString` for string
 
-## FilterKey
+## WithFilter
 
-TBD
-
-## FilterValue
-
-TBD
+It allows you set custom filter. Custom filter is type with method `Check` as defined by `Filter` inferface.
+So this way you can set arbitrary number of custom conditions which take into account keys and values.
+See `Advanced topics: Custom Filters` about details how to define and apply custom filters.
+There are no contemporary `Without` function for custom filters, only `With`. 
+So filter is passed when the function returns `true`.
